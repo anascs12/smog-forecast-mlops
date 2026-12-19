@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T12:44+05:00",
- "today": "2026-12-18",
+ "generated_at": "2026-12-19T12:27+05:00",
+ "today": "2026-12-19",
  "overall": "alert",
  "model": {
   "version": "smog-gbr@5d490e6",
@@ -24,23 +24,23 @@
   }
  },
  "monitoring_since": "2026-10-10",
- "forecasts_logged": 612,
- "forecasts_scored": 580,
+ "forecasts_logged": 624,
+ "forecasts_scored": 592,
  "accuracy": [
   {
    "horizon": 1,
    "scored": 112,
-   "live_mae_30d": 11.51,
-   "persistence_mae_30d": 14.39,
+   "live_mae_30d": 11.84,
+   "persistence_mae_30d": 14.5,
    "backtest_mae": 6.45,
-   "ratio": 1.79,
+   "ratio": 1.84,
    "status": "alert"
   },
   {
    "horizon": 2,
    "scored": 112,
-   "live_mae_30d": 13.53,
-   "persistence_mae_30d": 20.41,
+   "live_mae_30d": 13.55,
+   "persistence_mae_30d": 20.81,
    "backtest_mae": 8.01,
    "ratio": 1.69,
    "status": "alert"
@@ -48,49 +48,49 @@
   {
    "horizon": 3,
    "scored": 112,
-   "live_mae_30d": 15.87,
-   "persistence_mae_30d": 23.16,
+   "live_mae_30d": 15.96,
+   "persistence_mae_30d": 23.39,
    "backtest_mae": 8.7,
-   "ratio": 1.82,
+   "ratio": 1.83,
    "status": "alert"
   }
  ],
  "drift": [
   {
    "feature": "pm25_lag0",
-   "psi": 0.187,
-   "level": "moderate",
-   "reference_median": 53.5,
-   "current_median": 53.6
+   "psi": 0.813,
+   "level": "significant",
+   "reference_median": 54.0,
+   "current_median": 53.0
   },
   {
    "feature": "blh_night_target",
-   "psi": 0.413,
+   "psi": 0.459,
    "level": "significant",
-   "reference_median": 28.3,
-   "current_median": 40.4
+   "reference_median": 28.8,
+   "current_median": 34.6
   },
   {
    "feature": "wind_mean_target",
-   "psi": 0.882,
+   "psi": 0.96,
    "level": "significant",
    "reference_median": 5.3,
-   "current_median": 5.4
+   "current_median": 5.1
   },
   {
    "feature": "rh_mean_target",
-   "psi": 1.105,
+   "psi": 1.073,
    "level": "significant",
-   "reference_median": 63.1,
-   "current_median": 72.1
+   "reference_median": 63.0,
+   "current_median": 71.3
   },
   {
    "feature": "temp_mean_target",
-   "psi": 0.875,
+   "psi": 0.944,
    "level": "significant",
-   "reference_median": 14.0,
-   "current_median": 12.3
+   "reference_median": 13.9,
+   "current_median": 12.2
   }
  ],
- "drift_reference": "training days within \u00b130 days of 18 Dec (n=896)"
+ "drift_reference": "training days within \u00b130 days of 19 Dec (n=892)"
 }
